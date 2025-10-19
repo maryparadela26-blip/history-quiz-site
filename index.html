@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>History & Pre-Colonial Philippines Quiz</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body class="bg-slate-50 min-h-screen">
+  <div class="max-w-4xl mx-auto bg-white mt-6 shadow-lg rounded-2xl p-6">
+    <h1 class="text-2xl font-bold mb-2 text-center">Comprehensive Quiz: History & Pre-Colonial Philippine Society</h1>
+    <p class="text-center text-slate-500 mb-6">50 items • Multiple Choice, Identification, and True/False</p>
+
+    <form id="quizForm" class="space-y-6">
+      <div id="quizContainer" class="space-y-6"></div>
+      <button type="button" id="submitBtn" class="px-4 py-2 bg-emerald-500 text-white rounded-md hover:bg-emerald-600">Submit Answers</button>
+      <button type="button" id="downloadBtn" class="px-4 py-2 bg-blue-500 text-white rounded-md hover:bg-blue-600 ml-2 hidden">Download PDF</button>
+    </form>
+
+    <div id="result" class="mt-6 text-center text-lg font-semibold text-slate-700 hidden"></div>
+  </div>
+
+  <script>
+    const { jsPDF } = window.jspdf;
+    const questions = [
+      // Full 50 questions can be included here later
+    ];
+  </script>
+</body>
+</html>
